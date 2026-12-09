@@ -9,14 +9,14 @@ Yijia Wang, engineer and technical lead
 
 ## View the report
 
-Open the interactive report here: **[link to the GitHub Pages site]**
+Open the interactive report here: **https://xenan96.github.io/in-good-company/**
 
 The report is a single self-contained web page (`index.html`). To read it as a linear document, add `#report` to the end of the address. The supplementary materials are at `#appendix`.
 
 ## Contents
 
 - `index.html`: the interactive final report, with all photographs embedded.
-- `robot/`: the robot and interface code, written with Codex (silhouette capture, queue integration, and the Stretch drawing controller).
+- `robot/`: the robot and interface code, written with Codex: silhouette capture, queue integration and the Stretch drawing controller.
 
 ## Related links
 
